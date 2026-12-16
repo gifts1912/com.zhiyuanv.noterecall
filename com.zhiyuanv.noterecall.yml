@@ -27,9 +27,9 @@ modules:
         filename: noterecall.deb
         only-arches:
           - x86_64
-        url: https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-0.2.59-linux-amd64.deb
-        sha256: 6d4530018b40e1a3f7f3a263f01b1a5c6df9632e3095aa49477f65882c961500
-        size: 53847914
+        url: https://www.zhiyuanv.com/downloads/noterecall/desktop/NoteRecall-0.2.85-linux-amd64.deb
+        sha256: 9c5f2ba7ac5f321b0d60ea7abcb915db286739879bc79b4ef8837bd8ab27354a
+        size: 55211946
       - type: file
         path: apply_extra
       - type: file
